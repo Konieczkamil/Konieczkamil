@@ -1,7 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="106" viewBox="0 0 720 106" role="img" aria-labelledby="title">
-  <title id="title">Języki w moich projektach</title>
-  <rect width="720" height="106" rx="12" fill="#161b22"/>
-  <text x="24" y="35" fill="#e6edf3" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Języki w moich projektach</text>
-  <rect x="24" y="53" width="672" height="14" rx="7" fill="#30363d"/>
-  <text x="24" y="89" fill="#b1bac4" font-family="system-ui, sans-serif" font-size="14">Statystyki pojawią się po pierwszym odświeżeniu.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="128" viewBox="0 0 396 128" role="img" aria-labelledby="title">
+  <title id="title">Języki w moich projektach według bajtów kodu</title>
+  <rect x="0.5" y="0.5" width="395" height="127" rx="8" fill="#0d1117" stroke="#30363d" />
+  <defs>
+    <clipPath id="bar">
+      <rect x="20" y="20" width="356" height="8" rx="4" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bar)">
+    <rect x="20.00" y="20" width="203.06" height="8" fill="#79c0ff" />
+    <rect x="223.06" y="20" width="48.27" height="8" fill="#56d364" />
+    <rect x="271.33" y="20" width="37.30" height="8" fill="#d2a8ff" />
+    <rect x="308.63" y="20" width="23.51" height="8" fill="#e3b341" />
+    <rect x="332.14" y="20" width="21.44" height="8" fill="#ffa198" />
+    <rect x="353.58" y="20" width="10.40" height="8" fill="#39c5cf" />
+    <rect x="363.98" y="20" width="12.02" height="8" fill="#8b949e" />
+  </g>
+  <g fill="#e6edf3" font-family="system-ui, sans-serif" font-size="12">
+    <circle cx="24" cy="46" r="3" fill="#79c0ff" />
+    <text x="33" y="50" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">.php</text>
+    <text x="190" y="50" text-anchor="end" fill="#9da7b3">57,0%</text>
+    <circle cx="210" cy="46" r="3" fill="#56d364" />
+    <text x="219" y="50" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">.py</text>
+    <text x="376" y="50" text-anchor="end" fill="#9da7b3">13,6%</text>
+    <circle cx="24" cy="67" r="3" fill="#d2a8ff" />
+    <text x="33" y="71" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">.blade.php</text>
+    <text x="190" y="71" text-anchor="end" fill="#9da7b3">10,5%</text>
+    <circle cx="210" cy="67" r="3" fill="#e3b341" />
+    <text x="219" y="71" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">.html</text>
+    <text x="376" y="71" text-anchor="end" fill="#9da7b3">6,6%</text>
+    <circle cx="24" cy="88" r="3" fill="#ffa198" />
+    <text x="33" y="92" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">.cs</text>
+    <text x="190" y="92" text-anchor="end" fill="#9da7b3">6,0%</text>
+    <circle cx="210" cy="88" r="3" fill="#39c5cf" />
+    <text x="219" y="92" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">.css</text>
+    <text x="376" y="92" text-anchor="end" fill="#9da7b3">2,9%</text>
+    <circle cx="24" cy="109" r="3" fill="#8b949e" />
+    <text x="33" y="113">Pozostałe</text>
+    <text x="190" y="113" text-anchor="end" fill="#9da7b3">3,4%</text>
+  </g>
 </svg>
