@@ -1,1 +1,1 @@
-![Udział języków w moich projektach według bajtów kodu](./language-card-wide.svg)
+<img src="https://raw.githubusercontent.com/Konieczkamil/Konieczkamil/7f0a4d22530306b260464dc0d64b4e629923fd24/language-card-wide.svg" alt="Udział języków w moich projektach według bajtów kodu" width="100%">
