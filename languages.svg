@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="106" viewBox="0 0 720 106" role="img" aria-labelledby="title">
+  <title id="title">Języki w moich projektach</title>
+  <rect width="720" height="106" rx="12" fill="#161b22"/>
+  <text x="24" y="35" fill="#e6edf3" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Języki w moich projektach</text>
+  <rect x="24" y="53" width="672" height="14" rx="7" fill="#30363d"/>
+  <text x="24" y="89" fill="#b1bac4" font-family="system-ui, sans-serif" font-size="14">Statystyki pojawią się po pierwszym odświeżeniu.</text>
+</svg>
